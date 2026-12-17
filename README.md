@@ -37,8 +37,8 @@ Claude: Ana tiene 150.5 y Luis tiene 80.
 ## Instalación y uso (Windows PowerShell)
 
 ```
-git clone <URL-del-repositorio>
-cd <nombre-del-repositorio>
+git clone https://github.com/Kin-orozco/asistente-claude-herramientas.git
+cd asistente-claude-herramientas
 
 python -m venv .venv
 .venv\Scripts\activate
